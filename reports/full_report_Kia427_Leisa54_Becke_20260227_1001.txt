@@ -1,0 +1,152 @@
+
+================================================================================
+                    COMPREHENSIVE CLINICAL REPORT
+================================================================================
+Generated  : 2026-02-27 10:01
+System     : Healthcare AI Co-Pilot v1.0
+Patient    : Kia427 Leisa54 Becker968
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: CLINICAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+================================================================================
+                     CLINICAL SUMMARY REPORT
+================================================================================
+Generated  : 2026-02-27 10:01
+System     : Healthcare AI Co-Pilot v1.0
+
+PATIENT DEMOGRAPHICS
+--------------------------------------------------------------------------------
+Name       : Kia427 Leisa54 Becker968
+Gender     : female
+Birth Date : 1976-07-11
+Patient ID : a2f4237b-1a1c-5799-99de-35dfa05b19eb
+
+CONDITIONS
+--------------------------------------------------------------------------------
+Based on the clinical record, the patient has the following conditions:
+
+1. Chronic pain
+2. Chronic intractable migraine without aura
+3. Impacted molars
+4. Dependent drug abuse
+5. Housing unsatisfactory
+6. Only received primary school education
+7. Prediabetes
+8. Anemia
+9. Past pregnancy history of miscarriage
+10. Chronic sinusitis
+11. Gingivitis
+12. Overdose (resolved multiple times)
+13. Stress
+14. Reports of violence in the environment
+15. Victim of intimate partner abuse
+
+CURRENT MEDICATIONS
+--------------------------------------------------------------------------------
+Based on the clinical record, the patient is on the following medications:
+
+1. Ethinyl estradiol 0.01 MG Oral Tablet
+2. Levonorgestrel 0.15 MG Oral Tablet
+3. Drospirenone 3 MG Oral Tablet
+4. Ethinyl estradiol 0.02 MG Oral Tablet
+5. Inert ingredients 1 MG Oral Tablet
+6. Hydrochlorothiazide 25 MG Oral Tablet
+7. Lisinopril 10 MG Oral Tablet
+8. Insulin isophane, human 70 UNT/ML
+9. Insulin, regular, human 30 UNT/ML
+
+IMMUNIZATIONS
+--------------------------------------------------------------------------------
+Based on the clinical record, the patient has received the following immunizations:
+
+1. Influenza, split virus, trivalent, PF (2016-07-17)
+2. Hep A, adult (2016-07-17)
+3. Influenza, split virus, trivalent, PF (2018-07-22)
+4. Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed (2018-07-22)
+5. Hep A, adult (2018-07-22)
+6. Influenza, split virus, trivalent, PF (2020-07-26)
+7. COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose (2021-04-18)
+8. COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose (2021-05-09)
+9. Influenza, split virus, trivalent, PF (2022-07-31)
+10. Influenza, split virus, trivalent, PF (2024-08-04)
+11.
+
+PROCEDURES
+--------------------------------------------------------------------------------
+Based on the provided clinical record, the patient has had the following procedures:
+
+1. Medication reconciliation (2016-07-17)
+2. Assessment of health and social care needs (2016-07-17, 2018-07-22, 2020-07-26)
+3. Screening for domestic abuse (2016-07-17, 2020-07-26)
+4. Patient referral for dental care (2016-07-17)
+5. Dental consultation and report (2016-07-31)
+6. Dental care (2016-07-31)
+7. Removal of supragingival plaque and calculus from all teeth using dental instrument (2016-07-31)
+8. Removal of subgingival plaque and calculus from all teeth using dental instrument (2016-07-31)
+9. Dental plain X-ray bitewing (2016-07-31)
+10. Examination of gingivae (2016-07-31)
+11. Oral health education (2016-07-31)
+12. Rehabilitation therapy (2016-10-01, 2016-10-31, 2016-11-30, 2016-12
+
+KEY OBSERVATIONS / LAB RESULTS
+--------------------------------------------------------------------------------
+Key lab results and vitals:
+
+* Hemoglobin A1c: 5.96% (2016-07-17), 6.25% (2018-07-22)
+* Body Height: 155.4 cm (2016-07-17), 155.4 cm (2018-07-22)
+* Body Weight: 61.9 kg (2016-07-17), 61.9 kg (2018-07-22)
+* Body Mass Index (BMI): 25.63 kg/m2 (2016-07-17), 25.63 kg/m2 (2018-07-22)
+* Heart rate: 64/min (2016-07-17), 99/min (2018-07-22)
+* Respiratory rate: 15/min (2016-07-17), 12/min (2018-07-22)
+* Glucose: 78.88 mg/dL (2016-07-17), 64.1 mg/dL (2018-07-22)
+* Urea nitrogen: 7.37 mg/dL (2016-07-17)
+* Creatinine: 0
+
+================================================================================
+DISCLAIMER: This report is AI-generated from FHIR records.
+            Always verify with primary source data.
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: DRUG INTERACTION ALERTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Total alerts: 1
+
+1. 🟡 MEDIUM — lisinopril + hydrochlorothiazide
+   Monitor blood pressure and electrolytes — common combo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: CLINICAL RISK ASSESSMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Overall Risk : 🔴 CRITICAL
+Risk Score   : 19
+
+• 🔴 HIGH — Cardiovascular Risk
+  Triggers: hypertension
+  Action  : Cardiology follow-up recommended. Monitor BP, lipids, ECG.
+• 🔴 HIGH — Diabetes Complication Risk
+  Triggers: chronic kidney disease, microalbuminuria, disorder of kidney due to diabetes
+  Action  : Nephrology referral. Monitor HbA1c, GFR, urine albumin.
+• 🔴 HIGH — Kidney Disease Progression
+  Triggers: chronic kidney disease, glomerular filtration, creatinine
+  Action  : Nephrology referral. Avoid nephrotoxic drugs. Monitor GFR.
+• 🔴 HIGH — Substance Abuse Risk
+  Triggers: drug abuse, dependent, overdose
+  Action  : Addiction medicine referral. Safe prescribing protocols.
+• 🔴 HIGH — Domestic Violence Risk
+  Triggers: intimate partner, abuse, violence
+  Action  : Social work referral. Safety planning. Document carefully.
+• 🟡 MEDIUM — Diabetes Management
+  Triggers: type 2 diabetes, insulin
+  Action  : Regular HbA1c monitoring. Foot and eye exams annually.
+• 🟡 MEDIUM — Mental Health Risk
+  Triggers: anxiety, stress
+  Action  : Psychiatry/psychology referral. Regular mental health screening.
+
+================================================================================
+DISCLAIMER: AI-generated report. Verify with primary source data.
+            Not a substitute for clinical judgment.
+================================================================================

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Healthcare AI Co-Pilot — Architecture</title>
+<style>
+  body{
+    font-family:'Segoe UI',sans-serif;
+    background:#0f0f1a;color:#e2e8f0;
+    margin:0;padding:24px;
+  }
+  h1{
+    color:white;text-align:center;
+    font-size:24px;margin-bottom:4px;
+  }
+  .sub{
+    text-align:center;color:rgba(255,255,255,0.4);
+    font-size:13px;margin-bottom:32px;
+  }
+  .arch{display:flex;flex-direction:column;gap:12px;}
+  .layer{
+    border-radius:12px;padding:16px 20px;
+    border:1px solid rgba(255,255,255,0.1);
+  }
+  .layer-title{
+    font-size:11px;font-weight:700;
+    text-transform:uppercase;letter-spacing:2px;
+    margin-bottom:10px;
+  }
+  .boxes{
+    display:flex;gap:10px;flex-wrap:wrap;
+  }
+  .box{
+    border-radius:8px;padding:10px 14px;
+    font-size:12px;flex:1;min-width:120px;
+    border:1px solid rgba(255,255,255,0.1);
+  }
+  .box-title{font-weight:700;margin-bottom:3px;}
+  .box-sub{color:rgba(255,255,255,0.5);font-size:11px;}
+
+  /* Layer colors */
+  .ui-layer{background:rgba(0,120,212,0.1);}
+  .ui-layer .layer-title{color:#60a5fa;}
+  .api-layer{background:rgba(124,58,237,0.1);}
+  .api-layer .layer-title{color:#c084fc;}
+  .ai-layer{background:rgba(34,197,94,0.08);}
+  .ai-layer .layer-title{color:#4ade80;}
+  .ext-layer{background:rgba(251,146,60,0.08);}
+  .ext-layer .layer-title{color:#fb923c;}
+  .data-layer{background:rgba(148,163,184,0.08);}
+  .data-layer .layer-title{color:#94a3b8;}
+
+  /* Box accent colors */
+  .b-blue{background:rgba(0,120,212,0.15);
+          border-color:rgba(0,120,212,0.3);}
+  .b-purple{background:rgba(124,58,237,0.15);
+            border-color:rgba(124,58,237,0.3);}
+  .b-green{background:rgba(34,197,94,0.12);
+           border-color:rgba(34,197,94,0.3);}
+  .b-orange{background:rgba(251,146,60,0.12);
+            border-color:rgba(251,146,60,0.3);}
+  .b-red{background:rgba(239,68,68,0.12);
+         border-color:rgba(239,68,68,0.3);}
+  .b-teal{background:rgba(20,184,166,0.12);
+          border-color:rgba(20,184,166,0.3);}
+  .b-gray{background:rgba(148,163,184,0.1);
+          border-color:rgba(148,163,184,0.2);}
+
+  .arrow{
+    text-align:center;color:rgba(255,255,255,0.2);
+    font-size:18px;margin:0;
+  }
+
+  /* Feature grid */
+  .feat-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:10px;margin-top:24px;
+  }
+  .feat-card{
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.07);
+    border-radius:10px;padding:12px 14px;
+  }
+  .feat-icon{font-size:20px;margin-bottom:6px;}
+  .feat-title{
+    font-size:12px;font-weight:700;
+    color:white;margin-bottom:3px;
+  }
+  .feat-desc{
+    font-size:11px;
+    color:rgba(255,255,255,0.45);
+  }
+
+  /* Results table */
+  table{
+    width:100%;border-collapse:collapse;
+    margin-top:20px;font-size:12px;
+  }
+  th{
+    background:rgba(255,255,255,0.05);
+    padding:8px 12px;text-align:left;
+    color:rgba(255,255,255,0.6);
+    font-weight:600;border-bottom:1px solid
+    rgba(255,255,255,0.1);
+  }
+  td{
+    padding:8px 12px;
+    border-bottom:1px solid rgba(255,255,255,0.05);
+  }
+  .critical{color:#f87171;font-weight:700;}
+  .pass{color:#4ade80;font-weight:700;}
+
+  /* Limitation table */
+  .lim-table td:first-child{color:#fbbf24;}
+  .lim-table td:last-child{
+    color:rgba(255,255,255,0.5);font-size:11px;
+  }
+
+  .footer{
+    text-align:center;margin-top:32px;
+    color:rgba(255,255,255,0.2);font-size:11px;
+  }
+  .badge{
+    display:inline-block;
+    padding:2px 8px;border-radius:10px;
+    font-size:10px;font-weight:600;margin:2px;
+  }
+  .badge-blue{background:rgba(0,120,212,0.2);
+              color:#60a5fa;}
+  .badge-green{background:rgba(34,197,94,0.15);
+               color:#4ade80;}
+  .badge-purple{background:rgba(168,85,247,0.15);
+                color:#c084fc;}
+  .badge-yellow{background:rgba(234,179,8,0.15);
+                color:#fbbf24;}
+  .badge-red{background:rgba(239,68,68,0.15);
+             color:#f87171;}
+</style>
+</head>
+<body>
+
+<h1>🏥 Healthcare AI Co-Pilot</h1>
+<p class="sub">
+  System Architecture · v2.4 · Flask REST API +
+  Streamlit UI · Google Colab (A100 GPU)
+</p>
+
+<!-- Badges -->
+<div style="text-align:center;margin-bottom:24px">
+  <span class="badge badge-purple">Llama 3 8B</span>
+  <span class="badge badge-blue">FHIR R4</span>
+  <span class="badge badge-green">OpenFDA</span>
+  <span class="badge badge-purple">SNOMED CT</span>
+  <span class="badge badge-blue">ICD-10-CM</span>
+  <span class="badge badge-red">RBAC</span>
+  <span class="badge badge-yellow">HITL</span>
+  <span class="badge badge-green">PHI Safe</span>
+  <span class="badge badge-green">Audit Log</span>
+</div>
+
+<!-- Architecture layers -->
+<div class="arch">
+
+  <!-- UI Layer -->
+  <div class="layer ui-layer">
+    <div class="layer-title">
+      🖥️ Presentation Layer — Streamlit UI
+    </div>
+    <div class="boxes">
+      <div class="box b-blue">
+        <div class="box-title">💬 Clinical Q&A</div>
+        <div class="box-sub">Copilot-style chat</div>
+      </div>
+      <div class="box b-blue">
+        <div class="box-title">📋 Discharge</div>
+        <div class="box-sub">HITL approval</div>
+      </div>
+      <div class="box b-blue">
+        <div class="box-title">📝 SOAP Notes</div>
+        <div class="box-sub">HITL approval</div>
+      </div>
+      <div class="box b-blue">
+        <div class="box-title">🏥 Medical Coding</div>
+        <div class="box-sub">ICD-10 + SNOMED</div>
+      </div>
+      <div class="box b-blue">
+        <div class="box-title">🔎 SNOMED Search</div>
+        <div class="box-sub">531k+ concepts</div>
+      </div>
+      <div class="box b-blue">
+        <div class="box-title">🏥 FHIR R4</div>
+        <div class="box-sub">EHR integration</div>
+      </div>
+      <div class="box b-blue">
+        <div class="box-title">📊 Records</div>
+        <div class="box-sub">Patient history</div>
+      </div>
+      <div class="box b-blue">
+        <div class="box-title">📝 Audit Log</div>
+        <div class="box-sub">CSV export</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow">↕ HTTP REST</div>
+
+  <!-- API Layer -->
+  <div class="layer api-layer">
+    <div class="layer-title">
+      ⚙️ API Layer — Flask v2.4 (18 endpoints)
+    </div>
+    <div class="boxes">
+      <div class="box b-purple">
+        <div class="box-title">🔐 RBAC Middleware</div>
+        <div class="box-sub">4 roles · 11 permissions</div>
+      </div>
+      <div class="box b-purple">
+        <div class="box-title">🔒 PHI Masking</div>
+        <div class="box-sub">[PATIENT] replacement</div>
+      </div>
+      <div class="box b-purple">
+        <div class="box-title">✋ HITL Workflow</div>
+        <div class="box-sub">Approve/reject docs</div>
+      </div>
+      <div class="box b-purple">
+        <div class="box-title">📝 Audit Logger</div>
+        <div class="box-sub">Every action logged</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow">↕</div>
+
+  <!-- AI Layer -->
+  <div class="layer ai-layer">
+    <div class="layer-title">
+      🤖 AI/ML Layer
+    </div>
+    <div class="boxes">
+      <div class="box b-green">
+        <div class="box-title">🦙 Llama 3 8B</div>
+        <div class="box-sub">Clinical Q&A · Local · 12.8GB</div>
+      </div>
+      <div class="box b-green">
+        <div class="box-title">🗄️ ChromaDB RAG</div>
+        <div class="box-sub">Vector search · Patient sections</div>
+      </div>
+      <div class="box b-green">
+        <div class="box-title">🏥 Coding Agent</div>
+        <div class="box-sub">ICD-10 + SNOMED suggestions</div>
+      </div>
+      <div class="box b-green">
+        <div class="box-title">⚠️ Risk Engine</div>
+        <div class="box-sub">12 clinical rules · ICD-10 mapped</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow">↕</div>
+
+  <!-- External APIs -->
+  <div class="layer ext-layer">
+    <div class="layer-title">
+      🌐 External APIs
+    </div>
+    <div class="boxes">
+      <div class="box b-orange">
+        <div class="box-title">💊 OpenFDA API</div>
+        <div class="box-sub">fda.gov · Drug labels · 13 pairs</div>
+      </div>
+      <div class="box b-orange">
+        <div class="box-title">🔬 Snowstorm SNOMED</div>
+        <div class="box-sub">browser.ihtsdotools.org</div>
+      </div>
+      <div class="box b-orange">
+        <div class="box-title">🏥 HAPI FHIR R4</div>
+        <div class="box-sub">hapi.fhir.org/baseR4</div>
+      </div>
+      <div class="box b-teal">
+        <div class="box-title">🌐 ngrok</div>
+        <div class="box-sub">Demo tunnel (not production)</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow">↕</div>
+
+  <!-- Data Layer -->
+  <div class="layer data-layer">
+    <div class="layer-title">
+      💾 Data Layer
+    </div>
+    <div class="boxes">
+      <div class="box b-gray">
+        <div class="box-title">👥 113 Patients</div>
+        <div class="box-sub">Synthea FHIR · all_patients_v2.pkl</div>
+      </div>
+      <div class="box b-gray">
+        <div class="box-title">🏥 ICD-10-CM Index</div>
+        <div class="box-sub">30+ keyword → code mappings</div>
+      </div>
+      <div class="box b-gray">
+        <div class="box-title">📝 Audit Log CSV</div>
+        <div class="box-sub">Timestamped · Google Drive</div>
+      </div>
+      <div class="box b-gray">
+        <div class="box-title">📁 Reports Store</div>
+        <div class="box-sub">Approved docs · Google Drive</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Test Results -->
+<div style="margin-top:32px">
+  <h2 style="color:white;font-size:16px;
+             margin-bottom:12px">
+    📊 Integration Test Results (Day 25)
+  </h2>
+  <table>
+    <tr>
+      <th>Module</th>
+      <th>Tests</th>
+      <th>Result</th>
+      <th>Details</th>
+    </tr>
+    <tr>
+      <td>Health Check</td>
+      <td>13</td>
+      <td class="pass">✅ PASS</td>
+      <td>v2.4 · 9 features · FHIR online</td>
+    </tr>
+    <tr>
+      <td>RBAC</td>
+      <td>8</td>
+      <td class="pass">✅ PASS</td>
+      <td>4 roles · 11 permissions correct</td>
+    </tr>
+    <tr>
+      <td>Patient Risk</td>
+      <td>4</td>
+      <td class="pass">✅ PASS</td>
+      <td>All 4 CRITICAL (17/26/18/18)</td>
+    </tr>
+    <tr>
+      <td>Drug Interactions</td>
+      <td>4</td>
+      <td class="pass">✅ PASS</td>
+      <td>OpenFDA API · 3/4 patients flagged</td>
+    </tr>
+    <tr>
+      <td>Medical Coding</td>
+      <td>4</td>
+      <td class="pass">✅ PASS</td>
+      <td>ICD-10:15-20 + SNOMED:10</td>
+    </tr>
+    <tr>
+      <td>SNOMED CT</td>
+      <td>4</td>
+      <td class="pass">✅ PASS</td>
+      <td>Live Snowstorm · valid codes</td>
+    </tr>
+    <tr>
+      <td>FHIR R4</td>
+      <td>3</td>
+      <td class="pass">✅ PASS</td>
+      <td>Online · 4.0.1 (= R4)</td>
+    </tr>
+    <tr>
+      <td>ICD-10</td>
+      <td>4</td>
+      <td class="pass">✅ PASS</td>
+      <td>I10/E11/F41/E66 all found</td>
+    </tr>
+    <tr>
+      <td>HITL Workflow</td>
+      <td>4</td>
+      <td class="pass">✅ PASS</td>
+      <td>Generate → Approve → Save</td>
+    </tr>
+    <tr>
+      <td>PHI + Audit</td>
+      <td>7</td>
+      <td class="pass">✅ PASS</td>
+      <td>73 entries · 88% confidence</td>
+    </tr>
+    <tr style="background:rgba(34,197,94,0.07)">
+      <td><strong>TOTAL</strong></td>
+      <td><strong>55</strong></td>
+      <td class="pass"><strong>✅ 10/10 PASS</strong></td>
+      <td><strong>0 real failures</strong></td>
+    </tr>
+  </table>
+</div>
+
+<!-- Patient Results -->
+<div style="margin-top:24px">
+  <h2 style="color:white;font-size:16px;
+             margin-bottom:12px">
+    👥 Patient Summary
+  </h2>
+  <table>
+    <tr>
+      <th>Patient</th>
+      <th>Risk Level</th>
+      <th>Score</th>
+      <th>Conditions</th>
+      <th>Medications</th>
+      <th>Drug Alerts</th>
+      <th>ICD-10 Codes</th>
+      <th>Confidence</th>
+    </tr>
+    <tr>
+      <td>Kia427</td>
+      <td class="critical">🔴 CRITICAL</td>
+      <td>17</td><td>24</td><td>5</td>
+      <td>1 (FDA)</td><td>20</td><td>88%</td>
+    </tr>
+    <tr>
+      <td>Debby656</td>
+      <td class="critical">🔴 CRITICAL</td>
+      <td>26</td><td>24</td><td>13</td>
+      <td>1 (FDA)</td><td>20</td><td>97%</td>
+    </tr>
+    <tr>
+      <td>Preston275</td>
+      <td class="critical">🔴 CRITICAL</td>
+      <td>18</td><td>22</td><td>9</td>
+      <td>1 (FDA)</td><td>17</td><td>92%</td>
+    </tr>
+    <tr>
+      <td>Carlos172</td>
+      <td class="critical">🔴 CRITICAL</td>
+      <td>18</td><td>23</td><td>3</td>
+      <td>0</td><td>15</td><td>83%</td>
+    </tr>
+    <tr style="background:rgba(255,255,255,0.03)">
+      <td><strong>Average</strong></td>
+      <td class="critical"><strong>CRITICAL</strong></td>
+      <td><strong>19.75</strong></td>
+      <td><strong>23.25</strong></td>
+      <td><strong>7.5</strong></td>
+      <td><strong>0.75</strong></td>
+      <td><strong>18</strong></td>
+      <td><strong>90%</strong></td>
+    </tr>
+  </table>
+</div>
+
+<!-- Limitations -->
+<div style="margin-top:24px">
+  <h2 style="color:white;font-size:16px;
+             margin-bottom:12px">
+    ⚠️ Limitations &amp; Production Path
+  </h2>
+  <table class="lim-table">
+    <tr><th>Current (Demo)</th><th>Production Path</th></tr>
+    <tr><td>ngrok tunnel</td>
+        <td>Azure APIM + VPC + TLS</td></tr>
+    <tr><td>Synthea .pkl files</td>
+        <td>Live FHIR R4 EHR server</td></tr>
+    <tr><td>Simulated RBAC</td>
+        <td>SMART on FHIR OAuth2 + Keycloak</td></tr>
+    <tr><td>CSV audit log</td>
+        <td>Apache Kafka + PostgreSQL</td></tr>
+    <tr><td>Keyword risk rules</td>
+        <td>SNOMED CT / OMOP CDM</td></tr>
+    <tr><td>Single agent</td>
+        <td>Multi-agent maker-checker</td></tr>
+    <tr><td>Local Google Colab</td>
+        <td>HIPAA-eligible cloud</td></tr>
+  </table>
+</div>
+
+<!-- Feature grid -->
+<div style="margin-top:24px">
+  <h2 style="color:white;font-size:16px;
+             margin-bottom:4px">
+    ✅ Complete Feature Inventory
+  </h2>
+  <div class="feat-grid">
+    <div class="feat-card">
+      <div class="feat-icon">🦙</div>
+      <div class="feat-title">Llama 3 8B LLM</div>
+      <div class="feat-desc">Local inference · 12.8GB · No API cost</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🗄️</div>
+      <div class="feat-title">ChromaDB RAG</div>
+      <div class="feat-desc">Vector search · 113 patients · Section-aware</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">💊</div>
+      <div class="feat-title">OpenFDA API</div>
+      <div class="feat-desc">Real drug labels · 13 high-risk pairs</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏥</div>
+      <div class="feat-title">ICD-10-CM 2024</div>
+      <div class="feat-desc">30+ keyword mappings · Standard codes</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔬</div>
+      <div class="feat-title">SNOMED CT Live</div>
+      <div class="feat-desc">Snowstorm server · 531k+ concepts</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏥</div>
+      <div class="feat-title">HAPI FHIR R4</div>
+      <div class="feat-desc">Live sandbox · HL7 standard</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🤖</div>
+      <div class="feat-title">Medical Coding Agent</div>
+      <div class="feat-desc">Auto ICD-10 + SNOMED from conditions</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔐</div>
+      <div class="feat-title">RBAC (4 Roles)</div>
+      <div class="feat-desc">Doctor/Nurse/Admin/Viewer · 11 permissions</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">✋</div>
+      <div class="feat-title">HITL Workflow</div>
+      <div class="feat-desc">Generate → Review → Approve/Reject</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔒</div>
+      <div class="feat-title">PHI De-identification</div>
+      <div class="feat-desc">[PATIENT] masking in all LLM prompts</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📝</div>
+      <div class="feat-title">Audit Log</div>
+      <div class="feat-desc">Timestamped CSV · 73+ entries · Export</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🖥️</div>
+      <div class="feat-title">Copilot UI</div>
+      <div class="feat-desc">Microsoft Copilot style · 9 tabs · RBAC-aware</div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  Healthcare AI Co-Pilot v2.4 · Flask REST API ·
+  18 endpoints · 55 tests · 10/10 PASS<br>
+  Built with Llama 3, ChromaDB, SNOMED CT,
+  ICD-10-CM, FHIR R4, OpenFDA<br>
+  Synthetic data only · Not for clinical use
+  without validation
+</div>
+
+</body>
+</html>

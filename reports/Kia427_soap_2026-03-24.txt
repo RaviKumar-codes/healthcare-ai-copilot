@@ -1,0 +1,78 @@
+================================================================================
+                         CLINICAL NOTE (SOAP)
+================================================================================
+Date       : 2026-03-24
+Patient    : Kia427 Leisa54 Becker968
+Age/Gender : 49 yrs / Female
+Provider   : Healthcare AI Co-Pilot v2.0
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+S — SUBJECTIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Patient presents with the following active conditions:
+
+- Chronic pain (finding) (onset: 1990-10-13, status: active)
+- Chronic intractable migraine without aura (disorder) (onset: 1990-12-26, status: active)
+- Impacted molars (disorder) (onset: 1991-09-10, status: active)
+- Dependent drug abuse (disorder) (onset: 1992-06-03, status: active)
+- Housing unsatisfactory (finding) (onset: 1994-09-04, status: active)
+- Only received primary school education (finding) (onset: 1994-09-04, status: active)
+- Prediabetes (finding) (onset: 2001-09-16, status: active)
+- Anemia (disorder) (onset: 2001-09-16, status: active)
+- Past pregnancy history of miscarriage (situation) (onset: 2003-10-08, status: active)
+- Chronic sinusitis (disorder) (onset: 2010-01-29, status: active)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+O — OBJECTIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Last Visit : 2026-01-25
+
+Recent Lab Results:
+- Glucose [Mass/volume] in Serum or Plasma: 94.94 mg/dL (2026-01-11)
+- Urea nitrogen [Mass/volume] in Serum or Plasma: 17.82 mg/dL (2026-01-11)
+- Creatinine [Mass/volume] in Serum or Plasma: 1.858 mg/dL (2026-01-11)
+- Calcium [Mass/volume] in Serum or Plasma: 10.08 mg/dL (2026-01-11)
+- Sodium [Moles/volume] in Serum or Plasma: 136.56 mmol/L (2026-01-11)
+- Potassium [Moles/volume] in Serum or Plasma: 4.66 mmol/L (2026-01-11)
+- Chloride [Moles/volume] in Serum or Plasma: 101.26 mmol/L (2026-01-11)
+- Carbon dioxide, total [Moles/volume] in Serum or Plasma: 22.34 mmol/L (2026-01-11)
+
+Current Medications:
+  No active medications
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+A — ASSESSMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Overall Risk  : 🔴 CRITICAL
+Risk Score    : 19
+Active Issues : 12 conditions
+
+Risk Stratification:
+  🔴 HIGH   → 3 identified risks
+  🟡 MEDIUM → 5 identified risks
+
+Drug Interaction Alerts:
+  ⚠️ lisinopril + hydrochlorothiazide [MEDIUM]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+P — PLAN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Clinical Recommendations:
+  • Kidney Disease: Avoid nephrotoxic drugs.
+  • Substance Abuse Risk: Addiction medicine referral.
+  • Domestic Violence Risk: Social work referral. Safety planning.
+  • Diabetes Management: Regular HbA1c monitoring.
+  • Metabolic Syndrome: Lifestyle intervention.
+
+General Plan:
+  • Follow-up in 2 weeks
+  • Review medications at next visit
+  • Repeat labs as clinically indicated
+  • Patient education provided
+  • Referrals placed as indicated above
+
+================================================================================
+DISCLAIMER: AI-generated clinical note.
+            Verify with primary source data.
+            Not a substitute for clinical judgment.
+================================================================================

@@ -1,0 +1,159 @@
+
+================================================================================
+                    COMPREHENSIVE CLINICAL REPORT
+================================================================================
+Generated  : 2026-02-27 10:15
+System     : Healthcare AI Co-Pilot v1.0
+Patient    : Preston275 Willie882 Hirthe744
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: CLINICAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+================================================================================
+                     CLINICAL SUMMARY REPORT
+================================================================================
+Generated  : 2026-02-27 10:15
+System     : Healthcare AI Co-Pilot v1.0
+
+PATIENT DEMOGRAPHICS
+--------------------------------------------------------------------------------
+Name       : Preston275 Willie882 Hirthe744
+Gender     : male
+Birth Date : 1961-11-21
+Patient ID : 6754c4af-3a46-d0d4-d1df-6bc0fe400b65
+
+CONDITIONS
+--------------------------------------------------------------------------------
+Based on the clinical record, the patient has the following conditions:
+
+1. Chronic sinusitis
+2. Essential hypertension
+3. Chronic kidney disease stage 1
+4. Disorder of kidney due to diabetes mellitus
+5. Chronic kidney disease stage 2
+6. Microalbuminuria due to type 2 diabetes mellitus
+7. Chronic kidney disease stage 3
+8. Proteinuria due to type 2 diabetes mellitus
+9. Gingivitis
+10. Infection of tooth
+11. Primary dental caries
+
+CURRENT MEDICATIONS
+--------------------------------------------------------------------------------
+Based on the clinical record, the patient is on the following medications:
+
+1. DiphenhydrAMINE Hydrochloride 25 MG Oral Tablet
+2. Hydrochlorothiazide 25 MG Oral Tablet
+3. amLODIPine 2.5 MG Oral Tablet
+4. Acetaminophen 325 MG Oral Tablet
+5. Naproxen sodium 220 MG Oral Tablet
+6. Clopidogrel 75 MG Oral Tablet
+7. Simvastatin 20 MG Oral Tablet
+8. 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+9. Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+
+IMMUNIZATIONS
+--------------------------------------------------------------------------------
+Based on the clinical record, the patient has received the following immunizations:
+
+1. Influenza, split virus, trivalent, PF (2016-05-31)
+2. Influenza, split virus, trivalent, PF (2017-06-20)
+3. Influenza, split virus, trivalent, PF (2018-06-26)
+4. Influenza, split virus, trivalent, PF (2019-07-02)
+5. Influenza, split virus, trivalent, PF (2020-07-07)
+6. Influenza, split virus, trivalent, PF (2021-06-01)
+7. COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose (2021-08-24)
+8. COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose (2021-09-14)
+9. Influenza, split virus, trivalent, PF (2022-07-19)
+10. Td (adult), 5 Lf tetanus toxoid, pres
+
+PROCEDURES
+--------------------------------------------------------------------------------
+Based on the clinical record, the patient has had the following procedures:
+
+1. Assessment of health and social care needs (2016-03-29, 2016-05-31, 2016-06-14, 2016-08-23)
+2. Depression screening (2016-03-29, 2016-05-31, 2016-06-14, 2016-08-23)
+3. Patient referral for dental care (2016-03-29, 2016-05-31)
+4. Dental consultation and report (2016-04-12, 2016-06-21)
+5. Dental care (regime/therapy) (2016-04-12, 2016-06-21)
+6. Removal of supragingival plaque and calculus from all teeth using dental instrument (2016-04-12, 2016-06-21)
+7. Removal of subgingival plaque and calculus from all teeth using dental instrument (2016-04-12, 2016-06-21)
+8. Dental surgical procedure (2016-04-12)
+9. Dental application of desensitizing medic
+
+KEY OBSERVATIONS / LAB RESULTS
+--------------------------------------------------------------------------------
+Key lab results:
+
+* Glucose in Serum or Plasma: 82.81 mg/dL
+* Urea nitrogen in Serum or Plasma: 8.37 mg/dL
+* Creatinine in Serum or Plasma: 1.9639 mg/dL
+* Calcium in Serum or Plasma: 8.77 mg/dL
+* Sodium in Serum or Plasma: 136.32 mmol/L
+* Potassium in Serum or Plasma: 4.28 mmol/L
+* Chloride in Serum or Plasma: 108.97 mmol/L
+* Carbon dioxide, total in Serum or Plasma: 22.89 mmol/L
+* Glomerular filtration rate: 58.698 mL/min/{1.73_m2}
+* Glucose in Urine by Test strip: 1.3366 mg/dL
+* Bilirubin.total in Urine by Test strip: 0.78327 mg/dL
+* Ketones in Urine by Test strip: 9.5468 mg/dL
+* Protein in Urine by Test strip: 315.67 mg/dL
+
+Vitals:
+
+* Body Height: 165.7 cm
+* Body Weight: 76
+
+================================================================================
+DISCLAIMER: This report is AI-generated from FHIR records.
+            Always verify with primary source data.
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: DRUG INTERACTION ALERTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Total alerts: 1
+
+1. 🟡 MEDIUM — simvastatin + amlodipine
+   Increased statin exposure — max simvastatin 20mg
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: CLINICAL RISK ASSESSMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Overall Risk : 🔴 CRITICAL
+Risk Score   : 23
+
+• 🔴 HIGH — Cardiovascular Risk
+  Triggers: hypertension, coronary
+  Action  : Cardiology follow-up recommended. Monitor BP, lipids, ECG.
+• 🔴 HIGH — Diabetes Complication Risk
+  Triggers: chronic kidney disease, microalbuminuria, disorder of kidney due to diabetes
+  Action  : Nephrology referral. Monitor HbA1c, GFR, urine albumin.
+• 🔴 HIGH — Bleeding Risk
+  Triggers: clopidogrel
+  Action  : Monitor INR regularly. Assess bleeding risk before procedures.
+• 🔴 HIGH — Kidney Disease Progression
+  Triggers: chronic kidney disease, stage 3, glomerular filtration
+  Action  : Nephrology referral. Avoid nephrotoxic drugs. Monitor GFR.
+• 🔴 HIGH — Domestic Violence Risk
+  Triggers: violence
+  Action  : Social work referral. Safety planning. Document carefully.
+• 🟡 MEDIUM — Diabetes Management
+  Triggers: type 2 diabetes
+  Action  : Regular HbA1c monitoring. Foot and eye exams annually.
+• 🟡 MEDIUM — Mental Health Risk
+  Triggers: anxiety, stress
+  Action  : Psychiatry/psychology referral. Regular mental health screening.
+• 🟡 MEDIUM — Fall Risk
+  Triggers: fall, fracture
+  Action  : Fall prevention program. Bone density scan if indicated.
+• 🟡 MEDIUM — Polypharmacy Risk
+  Triggers: diphenhydramine
+  Action  : Medication review. Deprescribing assessment recommended.
+
+================================================================================
+DISCLAIMER: AI-generated report. Verify with primary source data.
+            Not a substitute for clinical judgment.
+================================================================================

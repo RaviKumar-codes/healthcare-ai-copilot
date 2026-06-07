@@ -1,0 +1,160 @@
+================================================================================
+                    DISCHARGE SUMMARY
+================================================================================
+Generated  : 2026-04-02
+System     : Healthcare AI Co-Pilot v2.4
+Patient    : Kia427 Leisa54 Becker968
+Standards  : ICD-10-CM | SNOMED CT | OpenFDA | FHIR R4
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PATIENT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Name         : Kia427 Leisa54 Becker968
+Age          : 49 years
+Gender       : Female
+Date of Birth: 1976-07-11
+Last Visit   : 2026-01-25
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MEDICAL CODING AGENT — ICD-10-CM SUGGESTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  E11.9      T2DM without complications
+  F19.20     Psychoactive substance use
+  G43.0      Migraine without aura
+  G43.9      Migraine unspecified
+  G89.29     Other chronic pain
+  G89.4      Chronic pain syndrome
+  J32.9      Sinusitis unspecified
+  K05.1      Chronic gingivitis
+  N18.3      CKD stage 3
+  N18.4      CKD stage 4
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RISK ASSESSMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Overall Risk : 🔴 CRITICAL  |  Score: 17
+  🔴 HIGH — Kidney Disease
+     ICD-10: N18.3, N18.4, N18.5 | SNOMED: 709044004
+     Action: Avoid nephrotoxic drugs.
+  🔴 HIGH — Substance Abuse Risk
+     ICD-10: F19.20, F11.20, T40 | SNOMED: 66214007
+     Action: Addiction medicine referral.
+  🔴 HIGH — Domestic Violence Risk
+     ICD-10: Z69.11, T74.11, Z91.41 | SNOMED: 404684003
+     Action: Social work referral.
+  🟡 MEDIUM — Diabetes Management
+     ICD-10: E11, E11.9, R73.09 | SNOMED: 44054006
+     Action: Regular HbA1c monitoring.
+  🟡 MEDIUM — Chronic Pain
+     ICD-10: G89.29, G43, M79.3 | SNOMED: 22253000
+     Action: Pain management review.
+  🟡 MEDIUM — Anemia Risk
+     ICD-10: D64, D50, D63 | SNOMED: 271737000
+     Action: Monitor CBC.
+  🟡 MEDIUM — Infection Risk
+     ICD-10: J32, J18, A41 | SNOMED: 40122008
+     Action: Monitor for infection.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ACTIVE CONDITIONS (15)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Chronic pain (finding) (onset: 1990-10-13, status: active)
+- Chronic intractable migraine without aura (disorder) (onset: 1990-12-26, status: active)
+- Impacted molars (disorder) (onset: 1991-09-10, status: active)
+- Dependent drug abuse (disorder) (onset: 1992-06-03, status: active)
+- Housing unsatisfactory (finding) (onset: 1994-09-04, status: active)
+- Only received primary school education (finding) (onset: 1994-09-04, status: active)
+- Prediabetes (finding) (onset: 2001-09-16, status: active)
+- Anemia (disorder) (onset: 2001-09-16, status: active)
+- Past pregnancy history of miscarriage (situation) (onset: 2003-10-08, status: active)
+- Chronic sinusitis (disorder) (onset: 2010-01-29, status: active)
+- Full-time employment (finding) (onset: 2018-07-22, status: active)
+- Stress (finding) (onset: 2020-07-26, status: active)
+- Essential hypertension (disorder) (onset: 2024-08-04, status: active)
+- Chronic kidney disease stage 2 (disorder) (onset: 2025-08-10, status: active)
+- Disorder of kidney due to diabetes mellitus (disorder) (onset: 2025-08-10, status: active)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RESOLVED CONDITIONS (20)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Medication review due (situation) (onset: 2010-09-26, resolved: 2016-07-17, status: resolved)
+- Full-time employment (finding) (onset: 2013-09-29, resolved: 2016-07-17, status: resolved)
+- Stress (finding) (onset: 2013-09-29, resolved: 2018-07-22, status: resolved)
+- Reports of violence in the environment (finding) (onset: 2013-09-29, resolved: 2018-07-22, status: resolved)
+- Overdose (disorder) (onset: 2016-03-04, resolved: 2016-03-05, status: resolved)
+- Part-time employment (finding) (onset: 2016-07-17, resolved: 2018-07-22, status: resolved)
+- Medication review due (situation) (onset: 2018-07-22, resolved: 2025-08-10, status: resolved)
+- Overdose (disorder) (onset: 2019-03-24, resolved: 2019-03-25, status: resolved)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CURRENT MEDICATIONS (0)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  None
+Previously: --- Completed ---
+- {7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique] (status: completed, date: 2016-07-24)
+- {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day] (status: completed, date: 2019-07-24)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RECENT LAB RESULTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Glucose [Mass/volume] in Serum or Plasma: 94.94 mg/dL (2026-01-11)
+- Urea nitrogen [Mass/volume] in Serum or Plasma: 17.82 mg/dL (2026-01-11)
+- Creatinine [Mass/volume] in Serum or Plasma: 1.858 mg/dL (2026-01-11)
+- Calcium [Mass/volume] in Serum or Plasma: 10.08 mg/dL (2026-01-11)
+- Sodium [Moles/volume] in Serum or Plasma: 136.56 mmol/L (2026-01-11)
+- Potassium [Moles/volume] in Serum or Plasma: 4.66 mmol/L (2026-01-11)
+- Chloride [Moles/volume] in Serum or Plasma: 101.26 mmol/L (2026-01-11)
+- Carbon dioxide, total [Moles/volume] in Serum or Plasma: 22.34 mmol/L (2026-01-11)
+- Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M: 78.021 mL/min/{1.73_m2} (2026-01-11)
+- Appearance of Urine: Cloudy urine (finding) (2026-01-11)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RECENT PROCEDURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Medication reconciliation (procedure) (2016-07-17)
+- Assessment of health and social care needs (procedure) (2016-07-17)
+- Screening for domestic abuse (procedure) (2016-07-17)
+- Patient referral for dental care (procedure) (2016-07-17)
+- Dental consultation and report (procedure) (2016-07-31)
+- Dental care (regime/therapy) (2016-07-31)
+- Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (2016-07-31)
+- Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (2016-07-31)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IMMUNIZATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Influenza, split virus, trivalent, PF (date: 2016-07-17, status: completed)
+- Hep A, adult (date: 2016-07-17, status: completed)
+- Influenza, split virus, trivalent, PF (date: 2018-07-22, status: completed)
+- Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed (date: 2018-07-22, status: completed)
+- Hep A, adult (date: 2018-07-22, status: completed)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DRUG INTERACTION ALERTS (Source: OpenFDA API)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🟡 MEDIUM — lisinopril + hydrochlorothiazide
+     Drug Interactions Lisinopril Hypotension - Patients on Diuretic Therapy: Patients on diuretics and especially those in whom diuretic therapy was recently instituted, may occasionally experience an exc
+     Source: FDA Drug Label
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOLLOW-UP INSTRUCTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  • Schedule follow-up within 2 weeks
+  • Review all active medications at next visit
+  • Monitor vitals and lab values as indicated
+
+  ⚠️ PENDING CLINICIAN APPROVAL — NOT FINALISED
+
+================================================================================
+DISCLAIMER: AI-generated · ICD-10-CM + SNOMED CT
+            Drug interactions via OpenFDA API
+            Requires clinician review before use
+================================================================================
+
+================================================================================
+CLINICIAN APPROVAL
+================================================================================
+Status   : APPROVED ✅
+Role     : Doctor
+Timestamp: 2026-04-02T05:38:45.058094
+Comments : Day 25 integration test
